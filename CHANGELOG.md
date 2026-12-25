@@ -13,6 +13,8 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   released app.
 - Update development dependencies with high-severity advisories: tar, undici,
   axios, follow-redirects, http-cache-semantics, source-map-js and joi.
+- Update Electron from 41 to 42 (42.11.18), which fixes a high-severity
+  advisory in the runtime the app ships with.
 
 ## [0.4.7] - 2026-11-24
 
