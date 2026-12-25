@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-25
+
 ### Security
 
 - Update the development dependencies Vite, concurrently (for shell-quote) and
@@ -336,7 +338,8 @@ Initial public release. Building in the open from here.
 - Per-lane colored branch graph with ref labels.
 - Resizable sidebar, light / dark / system theme, keyboard shortcuts.
 
-[Unreleased]: https://github.com/overcodelions/overgit/compare/v0.4.7...HEAD
+[Unreleased]: https://github.com/overcodelions/overgit/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/overcodelions/overgit/compare/v0.4.7...v0.5.0
 [0.4.7]: https://github.com/overcodelions/overgit/compare/v0.4.6...v0.4.7
 [0.4.6]: https://github.com/overcodelions/overgit/compare/v0.4.5...v0.4.6
 [0.4.5]: https://github.com/overcodelions/overgit/compare/v0.4.4...v0.4.5
