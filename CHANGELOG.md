@@ -6,6 +6,12 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- Update the development dependencies Vite, concurrently (for shell-quote) and
+  cross-spawn to fix critical advisories. None of them are included in the
+  released app.
+
 ## [0.4.7] - 2026-11-24
 
 ### Added
